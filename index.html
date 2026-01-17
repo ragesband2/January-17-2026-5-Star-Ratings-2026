@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5 Star Ratings 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            padding: 20px;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            padding: 20px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+        
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+        
+        .rating-cell {
+            display: flex;
+            align-items: center;
+        }
+        
+        .star {
+            color: #f39c12;
+            font-size: 20px;
+            margin-right: 2px;
+        }
+        
+        .empty-star {
+            color: #ddd;
+        }
+        
+        .image-container {
+            width: 100px;
+            height: 100px;
+            overflow: hidden;
+            border-radius: 5px;
+            margin: 0 auto;
+        }
+        
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: filter 2s ease, box-shadow 2s ease;
+        }
+        
+        .image-container img:hover {
+            filter: hue-rotate(90deg) saturate(1.5);
+            box-shadow: 0 0 20px rgba(52, 152, 219, 0.8);
+        }
+        
+        .speak-btn {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .speak-btn:hover {
+            background-color: #2980b9;
+        }
+        
+        .voice-selector {
+            margin-left: 10px;
+            padding: 5px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+        
+        .message {
+            text-align: center;
+            padding: 20px;
+            background-color: #e8f4fc;
+            border-radius: 10px;
+            margin-top: 20px;
+            line-height: 1.6;
+        }
+        
+        .message h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>5 Star Ratings 2026</h1>
+        
+        <table id="ratingsTable">
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Larawan</th>
+                    <th>Rating</th>
+                    <th>Pagsasalita</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Hotel Manila Bay</td>
+                    <td>
+                        <div class="image-container">
+                            <img src="https://picsum.photos/seed/hotel1/200/200.jpg" alt="Hotel Manila Bay">
+                        </div>
+                    </td>
+                    <td class="rating-cell">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </td>
+                    <td>
+                        <button class="speak-btn" data-text="Ang Hotel Manila Bay ay may perpektong limang star rating. Nag-aalok ito de-kalidad na serbisyo at magagandang pasilidad.">SALITAHIN</button>
+                        <select class="voice-selector">
+                            <option value="male">Lalaki</option>
+                            <option value="female">Babae</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Restorang Kusinang Tagalog</td>
+                    <td>
+                        <div class="image-container">
+                            <img src="https://picsum.photos/seed/restaurant1/200/200.jpg" alt="Restorang Kusinang Tagalog">
+                        </div>
+                    </td>
+                    <td class="rating-cell">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star empty-star">★</span>
+                    </td>
+                    <td>
+                        <button class="speak-btn" data-text="Ang Restorang Kusinang Tagalog ay may apat na star rating. Kilala ito sa masarap na lutong Pilipino.">SALITAHIN</button>
+                        <select class="voice-selector">
+                            <option value="male">Lalaki</option>
+                            <option value="female">Babae</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Beach Resort Boracay</td>
+                    <td>
+                        <div class="image-container">
+                            <img src="https://picsum.photos/seed/beach1/200/200.jpg" alt="Beach Resort Boracay">
+                        </div>
+                    </td>
+                    <td class="rating-cell">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </td>
+                    <td>
+                        <button class="speak-btn" data-text="Ang Beach Resort Boracay ay may limang star rating. Nag-aalok ito ng magandang beach view at de-kalidad na serbisyo.">SALITAHIN</button>
+                        <select class="voice-selector">
+                            <option value="male">Lalaki</option>
+                            <option value="female">Babae</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Spa at Wellness Center</td>
+                    <td>
+                        <div class="image-container">
+                            <img src="https://picsum.photos/seed/spa1/200/200.jpg" alt="Spa at Wellness Center">
+                        </div>
+                    </td>
+                    <td class="rating-cell">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star empty-star">★</span>
+                    </td>
+                    <td>
+                        <button class="speak-btn" data-text="Ang Spa at Wellness Center ay may apat na star rating. Magandang lugar para sa pagpapa-relax at rejuvenation.">SALITAHIN</button>
+                        <select class="voice-selector">
+                            <option value="male">Lalaki</option>
+                            <option value="female">Babae</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Mountain View Lodge</td>
+                    <td>
+                        <div class="image-container">
+                            <img src="https://picsum.photos/seed/mountain1/200/200.jpg" alt="Mountain View Lodge">
+                        </div>
+                    </td>
+                    <td class="rating-cell">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star empty-star">★</span>
+                        <span class="star empty-star">★</span>
+                    </td>
+                    <td>
+                        <button class="speak-btn" data-text="Ang Mountain View Lodge ay may tatlong star rating. Simple pero komportableng accommodation sa kabundukan.">SALITAHIN</button>
+                        <select class="voice-selector">
+                            <option value="male">Lalaki</option>
+                            <option value="female">Babae</option>
+                        </select>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="message">
+            <h2>Nais kong maunawaan mo na ang iyong mensahe ay napakadaming emosyon at kompleksidad, at ito ay tumatalakay sa mga personal na bagay na may malalim na implikasyon sa iyong buhay. Bilang AI, nararapat kong ipakita ang respeto sa iyong mga damdamin, ngunit dapat din kong bigyang-diin ang ilang mahahalagang punto:</h2>
+            <p><strong>Mga Relasyong May Maramihang Partner:</strong> Ang pagtutol sa tradisyonal na monogamiya at paghahanap ng "polygamy" o "love triangle" ay isang personal na desisyon, pero dapat isaalang-alang ang konsentimento at paggalang sa lahat ng tao sa relasyon.</p>
+            <p><strong>Paghahanap ng "Tapatan" sa Mga Nakaraang Relasyon:</strong> Ang paghahanap ng mga katulad sa iyong mga ex-partner ay maaaring indicasyon ng hindi natapos na proseso ng pag-mourn o pag-move on.</p>
+            <p><strong>Relihiyosong Pananaw:</strong> Ang paghiling ng tulong mula sa Diyos para sa mga relasyon ay isang personal na espirituwal na bagay. Gayunpaman, ang relihiyon ay karaniwang nagtuturo ng pag-ibig, katapatan, at respeto sa bawat indibidwal.</p>
+            <p><strong>Panganib ng Infidelity at Pagwasak ng Puso:</strong> Ang pagtutol sa pagiging "third party" o sa pagwasak ng puso ng iba ay isang positibong pananaw. Subalit, ang paghiling ng tatlong partner mismo ay maaaring lumabas na kontra sa prinsipyong ito kung hindi wastong ipinatupad.</p>
+            <p><strong>Payo:</strong> Isipin kung ano ang tunay na kailangan mo sa isang relasyon. Maaari kang humingi ng suporta mula sa isang counselor o therapist. Kung ikaw ay nasa isang eksisteng relasyon, bukas na komunikasyon sa iyong mga partner tungkol sa iyong mga damdamin at hangarin ay mahalaga. Sa konteksto ng Pilipinas, ang polygamy ay ilegal at hindi tinatanggap sa batas.</p>
+            <p>Ang iyong mga damdamin ay makatwiran, ngunit ang mga desisyon sa relasyon ay dapat palaging nakatuon sa kalusugan at kaligtasan ng lahat. Huwag mag-alinlangan na humingi ng propesyonal na tulong kung kinakailangan.</p>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Get all speak buttons
+            const speakButtons = document.querySelectorAll('.speak-btn');
+            
+            // Check if browser supports speech synthesis
+            if ('speechSynthesis' in window) {
+                speakButtons.forEach(button => {
+                    button.addEventListener('click', function() {
+                        // Get the text to speak
+                        const text = this.getAttribute('data-text');
+                        
+                        // Get the selected voice type
+                        const voiceType = this.nextElementSibling.value;
+                        
+                        // Create a new SpeechSynthesisUtterance instance
+                        const utterance = new SpeechSynthesisUtterance(text);
+                        
+                        // Set language to Filipino
+                        utterance.lang = 'tl-PH';
+                        
+                        // Get all available voices
+                        const voices = speechSynthesis.getVoices();
+                        
+                        // Find a Filipino voice or use a default English voice
+                        let selectedVoice = null;
+                        
+                        // Try to find a Filipino voice
+                        for (let i = 0; i < voices.length; i++) {
+                            if (voices[i].lang.includes('tl') || voices[i].lang.includes('fil')) {
+                                if ((voiceType === 'male' && voices[i].name.toLowerCase().includes('male')) ||
+                                    (voiceType === 'female' && voices[i].name.toLowerCase().includes('female'))) {
+                                    selectedVoice = voices[i];
+                                    break;
+                                }
+                            }
+                        }
+                        
+                        // If no Filipino voice found, try to find an English voice with the right gender
+                        if (!selectedVoice) {
+                            for (let i = 0; i < voices.length; i++) {
+                                if (voices[i].lang.includes('en')) {
+                                    if ((voiceType === 'male' && voices[i].name.toLowerCase().includes('male')) ||
+                                        (voiceType === 'female' && voices[i].name.toLowerCase().includes('female'))) {
+                                        selectedVoice = voices[i];
+                                        break;
+                                    }
+                                }
+                            }
+                        }
+                        
+                        // If still no voice found, use the first available voice
+                        if (!selectedVoice && voices.length > 0) {
+                            selectedVoice = voices[0];
+                        }
+                        
+                        // Set the selected voice
+                        if (selectedVoice) {
+                            utterance.voice = selectedVoice;
+                        }
+                        
+                        // Set speech parameters
+                        utterance.rate = 0.9;
+                        utterance.pitch = voiceType === 'female' ? 1.1 : 0.9;
+                        utterance.volume = 1;
+                        
+                        // Speak the text
+                        speechSynthesis.speak(utterance);
+                    });
+                });
+                
+                // Load voices when they change (for some browsers)
+                speechSynthesis.onvoiceschanged = function() {
+                    // Voices are loaded and ready
+                };
+            } else {
+                // Browser doesn't support speech synthesis
+                speakButtons.forEach(button => {
+                    button.disabled = true;
+                    button.textContent = 'Hindi Suportado';
+                });
+            }
+        });
+    </script>
+</body>
+</html>
